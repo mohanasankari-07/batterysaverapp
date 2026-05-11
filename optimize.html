@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimization Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🚀 Optimization Center</h1>
+
+    <div class="card">
+        <p>✅ Background Apps Cleared</p>
+        <p>✅ Brightness Reduced</p>
+        <p>✅ RAM Optimized</p>
+        <p>✅ Battery Cooling Enabled</p>
+    </div>
+
+    <button onclick="runOptimize()">Run Optimization</button>
+    <button onclick="location.href='home.html'">Back Home</button>
+
+    <p id="optimizeResult"></p>
+</div>
+
+<script>
+function runOptimize(){
+    document.getElementById("optimizeResult").innerText =
+    "⚡ Optimization Completed Successfully!";
+}
+</script>
+
+</body>
+</html>

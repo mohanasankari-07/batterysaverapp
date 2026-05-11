@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battery Saver Pro</title>
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#00f5ff">
+
+    <script>
+        setTimeout(() => {
+            window.location.href = "home.html";
+        }, 2500);
+    </script>
+
+    <style>
+        body{
+            margin:0;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            background:linear-gradient(135deg,#050816,#020617);
+            color:white;
+            font-family:Arial;
+        }
+
+        h1{
+            color:#00ff99;
+            font-size:36px;
+            text-shadow:0 0 20px #00ff99;
+            animation:pulse 1.2s infinite;
+        }
+
+        p{
+            font-size:18px;
+            color:#94a3b8;
+        }
+
+        @keyframes pulse{
+            0%{transform:scale(1);}
+            50%{transform:scale(1.1);}
+            100%{transform:scale(1);}
+        }
+    </style>
+</head>
+<body>
+    <h1>⚡ Battery Saver Pro</h1>
+    <p>Loading...</p>
+</body>
+</html>
